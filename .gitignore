@@ -1,0 +1,16 @@
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Виртуальные окружения
+venv/
+.venv/
+
+# Настройки и секреты
+.env
+
+# Мусор редакторов и ОС
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
